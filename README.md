@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Jeanne 👋
 
-<!--
-**scientific-cooperative-endfield/scientific-cooperative-endfield** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Open source contributor | Linux enthusiast | Python learner**
 
-Here are some ideas to get you started:
+I believe tech should serve people, not corporations.
+My code is my contribution to a freer, more equal world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏳️‍🌈 Queer, anarcho-communist, proud of it
+- 🐧 Debian user
+- 🤖 Using AI as my pair programmer and mentor
+- 🇺🇦 Based in Ukraine, aiming for global community
+
+**🛠 What I do:**
+- Learn Python by fixing real bugs, not just pet projects
+- Build bridges between people and code
+
+**📫 Find me:** Matrix: @nyarlathotep22:matrix.prg  — or just open an issue!
+
+> "No majority for pity." — KMFDM
