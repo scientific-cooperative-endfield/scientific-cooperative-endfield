@@ -1,3 +1,2 @@
 ### Hi, I'm Jeanne 👋
-
-Activity, unfortunately, will be rare. 
+The crazy autistic girl is back in touch!
